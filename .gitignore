@@ -1,2 +1,4 @@
-node_modules/
 .env
+/discord-bot
+/discord-bot.exe
+node_modules/
